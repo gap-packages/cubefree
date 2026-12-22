@@ -47,7 +47,7 @@ type representatives of Frattini-free groups of this size.
 <ManSection>
 <Func Name="IsomorphismCubefreeGroups" Arg="G, H"/>
 <Description>
-Returns an isomorphism between two cubefree groups <A>G</A> and <A>H</A>, if exists, and fail otherwise. It is assumed that the input groups are permutation groups or pc groups. The algorithm is currently efficient only for solvable input groups due to the lack of a constructive recognition algorithm for the simple factors PSL.
+Returns an isomorphism between two cubefree groups <A>G</A> and <A>H</A>, if it exists, and fail otherwise. It is assumed that the input groups are permutation groups or pc groups. The algorithm is currently efficient only for solvable input groups due to the lack of a constructive recognition algorithm for the simple factors PSL.
 </Description>
 </ManSection>
 <ManSection>
@@ -420,13 +420,13 @@ The command
 <P/>
 constructs the solvable groups of a random cubefree (but not squarefree) order at most <M>2^{28}-1</M> and does a random isomorphism test. Depending on the chosen number, the computation might not terminate due to memory problems.
 <P/>
-The following constructs the groups of three random cubefree orders less than 50000 compares the result with the
+The following constructs the groups of three random cubefree orders less than 50000 and compares the result with the
 &SmallGroups; library. Depending on the chosen orders, this may take a while:
 <P/>
 <C>RereadPackage("cubefree","tst/testSG.g");</C>
 <P/>
 The test file <A>testSGlong.g</A> constructs all cubefree groups of order at most
-50000 compares the results with the
+50000 and compares the results with the
 &SmallGroups; library. There will be a positive progress report every 50th
 order so that you can abort the test whenever you want.
 <P/>

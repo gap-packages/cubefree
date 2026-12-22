@@ -8,7 +8,7 @@
 
 The installation of the Cubefree package follows standard GAP rules.
 So the standard method is to unpack the package into the `pkg`
-directory  of your GAP distribution.  This will create an `cubefree`
+directory  of your GAP distribution.  This will create a `cubefree`
 subdirectory. 
 
 

@@ -48,7 +48,7 @@ how to install and load the &Cubefree; package.
 <Section Label="Theoretical background">
 <Heading>Theoretical background</Heading>
 In this section we give a brief survey about the main algorithm which is used
-to construct groups of cubefree order: the Frattini extension method. For a by
+to construct groups of cubefree order: the Frattini extension method. For a
 far more detailed description
 we refer to the above references; e.g. see the online version of <Cite Key="Di05"/>.
 <P/>
